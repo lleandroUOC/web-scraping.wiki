@@ -1,1 +1,15 @@
-Welcome to the web-scraping wiki!
+Universitat Oberta de Catalunya
+
+Dataset sobre oferta de cursos en la plataforma educativa coursera.
+
+Integrantes:
+
+* Luis Francisco Leandro Jiménez
+* Edna Espejo Osma
+
+El repositorio consta de los siguientes archivos:
+
+* README.md: información general del dataset y contexto.
+* Representacion grafica.001.jpeg: Representación visual de los datos capturados.
+* datacourses.csv: archivo que contiene los datos capturados
+* web-scraping.py: código para realizar el web scraping de la información.
