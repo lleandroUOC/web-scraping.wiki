@@ -13,3 +13,4 @@ El repositorio consta de los siguientes archivos:
 * Representacion grafica.001.jpeg: Representación visual de los datos capturados.
 * datacourses.csv: archivo que contiene los datos capturados
 * web-scraping.py: código para realizar el web scraping de la información.
+* LLEANDRO_EESPEJO.pdf: información en formato pdf
